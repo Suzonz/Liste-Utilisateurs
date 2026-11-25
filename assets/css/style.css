@@ -237,3 +237,67 @@ td.avatar-cell {
     object-fit: cover;
     display: block;
 }
+
+/* Téléphones : tout tient dans la largeur de l'écran, sans défilement horizontal */
+@media (max-width: 600px) {
+    body {
+        margin: 8px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    /* Les marges intérieures et les bordures comptent dans la largeur */
+    .form-container,
+    .modal {
+        box-sizing: border-box;
+    }
+
+    .form-container {
+        width: 100%;
+        margin-top: 30px;
+        padding: 20px 16px;
+    }
+
+    .user-list {
+        margin-top: 40px;
+    }
+
+    table {
+        width: 100%;
+        margin: 10px 0;
+        font-size: 16px;
+        table-layout: fixed;
+    }
+
+    table th,
+    table td {
+        padding: 8px 4px;
+    }
+
+    /* Les longues adresses passent à la ligne au lieu d'élargir le tableau */
+    table td {
+        overflow-wrap: anywhere;
+    }
+
+    .avatar {
+        max-width: 40px;
+        max-height: 40px;
+    }
+
+    .btn-container {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .modal {
+        width: calc(100% - 20px);
+        max-height: calc(100% - 20px);
+        overflow-y: auto;
+    }
+}
